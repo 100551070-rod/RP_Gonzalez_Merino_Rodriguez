@@ -1,0 +1,18 @@
+# ROS1 build artifacts
+catkin_ws/build/
+catkin_ws/devel/
+catkin_ws/install/
+catkin_ws/logs/
+catkin_ws/src/CMakeLists.txt
+
+# ROS2 build artifacts
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Python / IDE
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.vscode/
