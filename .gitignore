@@ -16,3 +16,10 @@ __pycache__/
 *.pyo
 *.egg-info/
 .vscode/
+**/build/
+**/devel/
+**/install/
+**/log/
+__pycache__/
+*.pyc
+catkin_ws_final_project/src/CMakeLists.txt
