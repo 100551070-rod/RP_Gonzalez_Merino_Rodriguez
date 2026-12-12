@@ -1,0 +1,17 @@
+<launch>
+  <!-- Main game node with Part II parameters -->
+  <node pkg="robot_info" type="game_node.py" name="game_node" output="screen" required="true">
+    <param name="user_name" type="string" value="" />
+    <param name="change_player_color" type="int" value="2" />
+    <param name="screen_param" type="string" value="phase1" />
+  </node>
+
+  <!-- Result node (subscriber + /user_score service client) -->
+  <node pkg="robot_info" type="result_node.py" name="result_game_node" output="screen" />
+
+  <!-- Keyboard control node -->
+  <node pkg="robot_info" type="control_node.py" name="control_node" output="screen" />
+
+  <!-- Interactive player registration node (opens in its own terminal via xterm) -->
+  <node pkg="robot_info" type="info_user_node.py" name="info_user_node" output="screen" launch-prefix="xterm -e" />
+</launch>
